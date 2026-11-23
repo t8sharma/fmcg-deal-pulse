@@ -1,39 +1,40 @@
 # FMCG Deal Pulse
 ### Recent M&A & Investment Activity in Fast-Moving Consumer Goods
-_Generated 16 Nov 2026, 15:25_
+_Generated 23 Nov 2026, 17:49_
 
 ## At a glance
 - **6** relevant FMCG deals tracked from **6** sources
-- Pipeline funnel: 35 ingested → 27 after de-duplication (8 removed) → 6 relevant
-- Most active categories: Other / Diversified (5), Beverages (1)
+- Pipeline funnel: 39 ingested → 29 after de-duplication (10 removed) → 6 relevant
+- Most active categories: Other / Diversified (3), Beauty & Personal Care (2), Beverages (1)
 
 ## Top deals this cycle
-1. FMCG major Marico acquires additional 24.09% stake in Plix parent for Rs 1,012 crore (rs 1,012 crore)
-  _Source: Indian Startup News · credibility 0.40 · relevance 66_  
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTU5Dbm9URGhmR3VPcEZNa1l5R01PWEF0Ylh6c0hXQmR0Rm5XVlJHd19NdW1qNHVRWGQxY2FCbFdYaEpJZXU1NDZ1ZzBzYW9Lbl9fUkxJSHlKTFBrTWE2YTQ2V0RJRkRZRkZJcTRmMUxTZndGczRtMkt4QXZ3azlSWjRTTDNLNTdibXFLTnJNdFBjN2xsWDhyeFR3eGtXVXhNM1lveUdTWldwV1lQQUVmS0hXTkRnbUtOOGlaSzdOcVFIUVnSAcMBQVVfeXFMUE1OQ25vVERoZkd1T3BGTWtZeUdNT1hBdGJYenNIV0JkdEZuV1ZSR3dfTXVtajR1UVhkMWNhQmxXWGhKSWV1NTQ2dWcwc2FvS25fX1JMSUh5SkxQa01hNmE0NldESUZEWUZGSXE0ZjFMU2Z3RnM0bTJLeEF2d2s5Ulo0U0wzSzU3Ym1xS05yTXRQYzdsbFg4cnhUd3hrV1V4TTNZb3lHU1pXcFdZUEFFZktIV05EZ21LTjhpWks3TnFRSFFZ?oc=5
+1. Leading CPG Brokerage Harvest Group Acquires Good Peeps Retail Media Agency
+  _Source: Forbes · credibility 1.00 · relevance 42_  
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTNHY240Tlg5RG51bER5dF9iMTdJbTNBQ012S1p2TjRlTlh4SjR0LWMycWtNbTN2R3phM2IxTWtMaXZWdlFmUGhIV0p3TE0xUWU3Znc1Rzh2a3RIWk9raXhMaFAtVk5Ccmd1MGtITm9Xemx1SklZb1JjNEhBWG9tWEZkbkExWm1rWlRJSmtHemYyaGJWWWpNcUZNZ0lQWEJpSWEwbFNlMjZWZHhpaVZvVm9qcU5IbHB1aGRhaXR4WjhYUHJvZ1lkOQ?oc=5
 
-2. Consumer spending on ITC-acquired brands Savlon, Nimyle to double in medium term
-  _Source: The Economic Times · credibility 1.00 · relevance 39_  
-  https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUXM4VE1pbUxpaFZCTE9zNXJFYUFqQTdPbElOT0wzQU1pVzdGOUNBN1VaNnBIeldFS29aVnVyczJ3Wk5LVGNLLUdLc0ZQSDJwNnh0bzZpbXFrNnY3S0FTUGFoWUpHU2hkU1RtRjFOeng4T2NjeV9FTEZVZERZSTdxQVRxZE95a3JscDZja053Uldtd3NPNnhzUVNTTHdtYTVUVzkzNC1YWVU1QjRKQTZTb2xoZ1E4SzYzaG9tZ2tWZ1JfVWoyRGtnTHEwWklBNXpicVYxb2g1aHIyUTEtTjdzYVlyU3FfNVJ5ZnV2ZU5KMjJ2emfSAfgBQVVfeXFMTXRNSE1fRm4teFRTSzRQbVNGZjdpZVVRRTY1MF9PZFF6TkRfby1ORTFEZ2VTLV9NbGxWYUVWZEMySF9GYktNa2RGbk1jdUdsSkR0OFhwZXN1RFpXeTQzLWNjcW5oR21EdGdqVkd2RkdTWlRSQWZzWmxCOWNxeGVWVThLb285Sl9EN1RGV3N2cFozLVhraW1USW15LWlUbUZaMzFXcG5OclIwZERwUUNSaWxLcVBzOEh2c0k4amFUZDAxeEU1WVE1V1g3REJWT3J1aXl5TWdiUUY2azBBMFpEc1plWHExZW1CWmpiODlCbVhyQWVES0N5TGw?oc=5
+2. Brazil's JBS acquires personal care brand Flora
+  _Source: FashionNetwork France · credibility 0.40 · relevance 42_  
+  https://news.google.com/rss/articles/CBMimwFBVV95cUxOWFNkZld0QTltX0gyRUw4VzJYSzMzc3hENGhCM2tmNjZOOTdCTkh0bjdwNF9NamNvYW5EMXZHY2tWYzMwTERhTUlqX08xUENPejFGVlJVN1JKQXcyTVRFWmhkUE9tLUhKd0NNaG0tQ0xtMDNPWUlyc3hoM0RkUHl2SmYwTFpiajN6M1ZkRG83Sy1JUWdKSHdtZjJvUQ?oc=5
 
 3. Kraft Heinz (KHC) Agrees $650 Million Coffee Divestiture While Keeping A Minority Stake ($650 million)
   _Source: Simply Wall St · credibility 0.40 · relevance 39_  
   https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVlwZGtYbnFVTjJ6TnQ4R3lQNDhGaHhFZHJxOG1COVJDT1JCVTBZdmt5Ym1vWlZ0bmV2c0tfRVBNWTdIdGdPQk1aS0tzVkp5RUIzazRBdlZLSEQzZHZPakdVdUE3M0xUZklUOXdnWTlZZHE3U19QQkhGOG5NWmNCNTJNU25hSDdMNVp1YjB6TFVYQ2wwWi02WmwzM1JES1FVVjZMUVdkVHhpbDQ1cnZxY2Z3bkFabGR5TmE1Qkg0dUdDQjJ1bVU0Q0FCYVd4S2tldWRqcndn0gHbAUFVX3lxTFBMWS1VOWgtRk1EVnp1d2xiMDFvcGxzYU1CNGU5TmpzZ0wtTzkyM1c0N3NSRmd6d1J4enIwcmJXSFNtN2dLREMwMHg2U0JTQWE0LWVTc19GN2U1dWo2TFVfY1JIZHNaVE0xTWlCc3BGc0hoeFduVXI1bGRRd09Fc05rMEFBT3hvUk03OGU0QUh2c3VzU1pUaDJFY1h3SW0yamQ2ZWpSOVZJaVJOVzBTUXdjQm9HdWdNc0Q4YklJQzN0ME50QldQTWJhNHpmNXpYVl9xSnRkbWVqSkFhUQ?oc=5
 
-4. **Danone → Australian-based Made Group**. Danone completes acquisition of Australian-based Made Group
+4. Church & Dwight to Acquire 45% Stake in Curly Hair Care Brand BALI CURLS
+  _Source: Oui Speak Fashion (OSF) · credibility 0.40 · relevance 33_  
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE1xaWwyVDdpMVJqdjN6UFF0VlFWQjJMdTQ3eDNkRFBYV2c2eDFfdGgwX2NIbHA0bkNCeXdRQUJ0c19qaW1aQmRxYVN5WkVhbHZZOTVkQ1NyVW5jUnlsaXJrT3ZMZHVPM3ZsRTVZ?oc=5
+
+5. **Danone → Australian-based Made Group**. Danone completes acquisition of Australian-based Made Group
   _Source: Inside FMCG · credibility 0.40 · relevance 32_  
   https://news.google.com/rss/articles/CBMingFBVV95cUxPVk5KMXQzdWZGUXlJSDZwN2FvcG5LNlBLX3R1Nk02dGdzM3R4bVFJQlVzeTZyTUpaNXNYQVV4dXFXRHBFLTU4Tm9fR1pIUzVqVE5rWFYxQnd5VDZjSkRZSjRwekdZTm9CRkxWc3hmWHprdHczMHJBTVFvRmlnbzNhTlZ2Q3dGQTc4NFJneGZka0Y1UU10SGptR2pRQVQ1QQ?oc=5
 
-5. ITC completes Rs 645 crore acquisition of Yoga Bar parent company (rs 645 crore)
-  _Source: Indian Television Dot Com · credibility 0.40 · relevance 29_  
-  https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTE5UXplTEtGVldKbkpRT0hTWjlINHQ1OWx5RDkyTzUzWloyX3N4VkpzVW44bUNISy1xUXJfNnBmVnNrUW1vRmJvY3lDN2FvdTVCc3U2OTc5YTBhdHVjYkx1ZnBXeV9QT0lkUDFXa19vVnU1ZUZ2NjlkelZvbWVzNkktTHNIcEVKMi1MaGJPOWxrdmlTeFZfa1B5WVJFQ2dL?oc=5
-
-6. Church & Dwight Announces Strategic Investment in BALI CURLS™ and BALI GENTS™
-  _Source: Business Wire · credibility 1.00 · relevance 17 · corroborated by 2 sources_  
-  https://news.google.com/rss/articles/CBMiygFBVV95cUxPNDFwSUFqdEVzQ1ZqX0xmcnZXM0pneHhsYkt5Uy1GZ2FGMjctUmtPM0l5NUZFNF9hby1abFAzOFptT3VXaVNPdlhlYWhCM29MNkRtZ1h4QTRBYWtuM1pmME9PazFMWF9TMkNOT20tLV9ETWNkVkp6LVBRVHFjTVhiZDFvRTVJWkIyUkpjNl9CalBTaGtMYkJ3MDZiQUM2d1poLWVxdnJYWXp5ZEdCREFWUEplWFVQYzRKY3ItMnd0ODNsUVZlTzlCanB3?oc=5
+6. JBS enters beauty market with US$542 M Flora acquisition.
+  _Source: Personal Care Insights · credibility 0.40 · relevance 32_  
+  https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXl2MUFlaFpVeGQyVWU0cENielF1SDU5a2ZwRDhmNTVxY1N4em5fNVIxc3g0SnVFMUx1a2ZyRmw5MGp4eEpzeDVvVjNUTkNTdnZFZlFhb1ZuTEMxRkMyN0xCTlpfdE5KeXJDN1NNX1dlYWR2b3F5akg5cndTT0V4Vg?oc=5
 
 ## By category
-- **Other / Diversified**: 5 deal(s)
+- **Other / Diversified**: 3 deal(s)
+- **Beauty & Personal Care**: 2 deal(s)
 - **Beverages**: 1 deal(s)
 
 ## How this was built (methodology & assumptions)
