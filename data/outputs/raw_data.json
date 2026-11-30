@@ -1,5 +1,38 @@
 [
   {
+    "title": "Marico Acquires Additional 20% Stake In Cosmix For Rs 113.65 Cr - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSUVtRlJ3UUNlZUlCWW9PR0RJOHg2YzdvZTNreWs5RnRlOVQ2VTZLQXNiMGVpekV6aTBadWN2ekZVb1Q3RGxrNHQtTkRlbGp6Q2NmTWx0V0hEMTdKUlRYci1WNmZ5MGhqMnpuUFE2V0ZIRmYwUEJLZ1lMYUFUcDFaeHcxeTVZb2pYQlhsN0RMWjlENHBvSi1zVlBPMmt4OVpxbGotQjMwdTB2QTBWWUE2d0lWOVNHNURFcUJF?oc=5",
+    "summary": "Marico Acquires Additional 20% Stake In Cosmix For Rs 113.65 Cr TradingView",
+    "published": "2026-11-30T12:18:12+00:00",
+    "source_name": "TradingView",
+    "query": "FMCG acquisition",
+    "title_clean": "Marico Acquires Additional 20% Stake In Cosmix For Rs 113.65 Cr",
+    "publisher": "TradingView",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "TradingView"
+    ],
+    "relevance_score": 49,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "acquire",
+      "acquires",
+      "stake in"
+    ],
+    "fmcg_terms_hit": [],
+    "companies_hit": [
+      "marico"
+    ],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "rs 113.65 cr",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=8(acquire,acquires,stake in); fmcg=0; companies=1"
+  },
+  {
     "title": "Kimberly-Clark completes $48.7 billion acquisition of Kenvue - Cosmetics Business",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHZzS0E0SDAwM0FDS3RmN0JNcHlyVGprdkczVUFnSExYUGlFb1BNVmhfN1lVa2hmSDlod08zOThrS1R3cGF6cktsaGVNenFKYWY0bHNFblRmRWV0Mlp1bEdGUUxtUEJIbzc5cGxGVi1jNUtwalNZcWtpMlN2MU9MWWxWeHdFcmU0bWNoUDhZeWJqLTg?oc=5",
     "summary": "Kimberly-Clark completes $48.7 billion acquisition of Kenvue Cosmetics Business",
@@ -11,12 +44,14 @@
     "domain": "news.google.com",
     "credibility": 0.75,
     "credibility_reason": "Tier 2 (trade press): publisher 'cosmetics business'",
-    "dup_count": 5,
+    "dup_count": 7,
     "also_reported_by": [
       "Cosmetics Business",
       "Inside FMCG",
       "NAI500",
-      "Simply Wall St"
+      "Personal Care Insights",
+      "Quiver Quantitative",
+      "Tracxn"
     ],
     "relevance_score": 23,
     "is_relevant": false,
@@ -32,6 +67,38 @@
     "deal_value": "$48.7 billion",
     "category": "Beauty & Personal Care",
     "relevance_reason": "deal=3(acquisition); fmcg=2; companies=0"
+  },
+  {
+    "title": "ITC shares jump 4% to 5-month high as FMCG index tops sectoral gainers; know reason behind today’s rally? - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZ3JMWlpqVGM1NWROQUZ0OXoyeXJxQk56QWZDVHZremt5cFBNaGxEWGc5aFZjd3ZjT2d3Zk5mVVVGU2I3ck5WX01RUGtqSUFVSHR3MXJ5Q1VkSVotWWZfSG9EUGtwc2dLc1ptaUNySXp3RGhPajBzanByMS1QMTNSbXZwc3hlMm9nSVpLZVVDNXVwVUJkemVxN1NfTkQ1dGdkaFBrakJsMGc2Y2tzWkdDaGtZajBvcDlaRG1tM2V0cThCbGF4M3hnLXBqXzJQQnpfbFdYeVJETEhtTWZfWHE2NE5BVnZEdmNSQ3djenQxQUpfQ3NWRlJoUQ?oc=5",
+    "summary": "ITC shares jump 4% to 5-month high as FMCG index tops sectoral gainers; know reason behind today’s rally? TradingView",
+    "published": "2026-11-16T08:00:00+00:00",
+    "source_name": "TradingView",
+    "query": "FMCG acquisition",
+    "title_clean": "ITC shares jump 4% to 5-month high as FMCG index tops sectoral gainers; know reason behind today’s rally?",
+    "publisher": "TradingView",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 2,
+    "also_reported_by": [
+      "TradingView",
+      "Upstox"
+    ],
+    "relevance_score": 16,
+    "is_relevant": false,
+    "deal_terms_hit": [],
+    "fmcg_terms_hit": [
+      "fmcg"
+    ],
+    "companies_hit": [
+      "itc"
+    ],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=0(-); fmcg=3; companies=1"
   },
   {
     "title": "Danone completes acquisition of Australian-based Made Group - Inside FMCG",
@@ -67,25 +134,57 @@
     "relevance_reason": "deal=3(acquisition); fmcg=3; companies=1"
   },
   {
-    "title": "FMCG Stock Jumps 10% After Acquiring US Firm MK Foods Holdings Inc. for an Enterprise Value of ₹54.10 Cr - Trade Brains",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPT1ZITk81cGFBaGZNaGJMSHZvTl9KV0V1YVhrSmplcEwtMUQ0b2NLN21JMU03cU4tUlFfdWJQZ2ZBUExSZ0x2T0ozcDE4VTN5MUR1cUU0ZWlldzREc3hOc0F3TGI4TjNSV1dTcnlNbDBpTS1Sc3pBMEtRYVZLM2huRTdiTldjbXZ3V29MVmVwMzd5UHN4eW5mVDBYS2JzS251SHJ3NDdFdTlMU0p6cVJ0bnQxQlZRd1FCY1o3WTdqZEQzdnVMVEsyTEUybkhxTHVtTWk2NmJ4TjlsX1dNX0hvSg?oc=5",
-    "summary": "FMCG Stock Jumps 10% After Acquiring US Firm MK Foods Holdings Inc. for an Enterprise Value of ₹54.10 Cr Trade Brains",
-    "published": "2026-11-19T06:38:21+00:00",
-    "source_name": "Trade Brains",
-    "query": "FMCG acquisition",
-    "title_clean": "FMCG Stock Jumps 10% After Acquiring US Firm MK Foods Holdings Inc. for an Enterprise Value of ₹54.10 Cr",
-    "publisher": "Trade Brains",
+    "title": "L’Occitane offloads Elemis as Seppic expands green chemistry portfolio. - Personal Care Insights",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcV9Zd2pWRkpLTXd6MFViTUpYb09LZEwxekNNRlVlV0hMN3NISVRNWUNKdkFhTDFpOEdDdVM2aldmbEo3bmhWVTZpZW51TkMtTTJCMTRVZm5zNThmQ1B0S0ZLbkktUXAwWFNHQkprMTV5Vjhxbk1NVFpQemtWMVJrM0NtRmFhSnlmYzVkNDZtTS1lX0dY?oc=5",
+    "summary": "L’Occitane offloads Elemis as Seppic expands green chemistry portfolio. Personal Care Insights",
+    "published": "2026-11-05T08:00:00+00:00",
+    "source_name": "Personal Care Insights",
+    "query": "personal care brand acquisition",
+    "title_clean": "L’Occitane offloads Elemis as Seppic expands green chemistry portfolio.",
+    "publisher": "Personal Care Insights",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 2,
     "also_reported_by": [
-      "Dealroom",
-      "Trade Brains"
+      "Inside FMCG",
+      "Personal Care Insights"
     ],
-    "relevance_score": 13,
+    "relevance_score": 10,
     "is_relevant": false,
     "deal_terms_hit": [],
+    "fmcg_terms_hit": [
+      "personal care"
+    ],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=0(-); fmcg=3; companies=0"
+  },
+  {
+    "title": "Mitra FMCG, Tanvi Foods merge in $64.3M farm-to-fork deal - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRkQwMjByVmJYRksxMmZuRmxFYmFVS19vbW5OdDJRSDNaVkszS2RwQkRWQ2REWm16SlFWZ003T0xnZXd3VlZRZno0bnJsUVdKaXBwU1NzMHFpUFp6cV9vXzA4UkZGVGJZSVljQ05tWEdXbXZqcnhTYWNkTWNSbGZzb053RVMtMEFFanJFaUpYWWRkZlU?oc=5",
+    "summary": "Mitra FMCG, Tanvi Foods merge in $64.3M farm-to-fork deal Dealroom",
+    "published": "2026-11-19T16:55:21+00:00",
+    "source_name": "Dealroom",
+    "query": "FMCG merger",
+    "title_clean": "Mitra FMCG, Tanvi Foods merge in $64.3M farm-to-fork deal",
+    "publisher": "Dealroom",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "Dealroom"
+    ],
+    "relevance_score": 29,
+    "is_relevant": false,
+    "deal_terms_hit": [
+      "merge",
+      "deal"
+    ],
     "fmcg_terms_hit": [
       "fmcg",
       "food"
@@ -93,55 +192,25 @@
     "companies_hit": [],
     "acquirer": "",
     "target": "",
-    "deal_value": "54.10 cr",
+    "deal_value": "",
     "category": "Food",
-    "relevance_reason": "deal=0(-); fmcg=4; companies=0"
+    "relevance_reason": "deal=3(merge,deal); fmcg=4; companies=0"
   },
   {
-    "title": "Retail Holding and Label’Vie postpone merger - africabusinessplus.com",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHhzQV9pejZIS3NWWEx2ekw2RmN6TTkwZkFXTURSNUdNd2J5OUxoZ1QxandEUU50azB2RWlTLXZWM1FSSlpLR2tfVWstMFVzVzE3OG4zTkJCem5OeDcyWE1BNGh5Y0dyOGdJSlNWU2NTNWpCRXR6c3N5U3BLWnhxSk9GQWxWZXQ1WG1ZeEYwMUZpSTQ?oc=5",
-    "summary": "Retail Holding and Label’Vie postpone merger africabusinessplus.com",
-    "published": "2026-10-20T07:00:00+00:00",
-    "source_name": "africabusinessplus.com",
-    "query": "FMCG merger",
-    "title_clean": "Retail Holding and Label’Vie postpone merger",
-    "publisher": "africabusinessplus.com",
+    "title": "Butterfly Equity acquires CPG flexible packaging firm ePac - PEI Private Equity",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHZkQTdBMjlUZC1DdkxMdDdHcjZ1ZHpoS1o0ekM4V3FYcGVCQ2JNbGVYZ3RPelhRWHhkYU5KV0E5MWNDZnJpMFhpNm5OUUkzSGVxMjdBQlZiNE5FSHRaZlZjbFVFUUN0UjdYMDRyelhxNjl3TDQ5VW0zMEpEbWlNWEtvZ29YOG1QT1o4V051VmZIYWVuTlhPZVU0NW1CSUY3dWpibg?oc=5",
+    "summary": "Butterfly Equity acquires CPG flexible packaging firm ePac PEI Private Equity",
+    "published": "2026-11-05T00:11:03+00:00",
+    "source_name": "PEI Private Equity",
+    "query": "consumer packaged goods acquisition",
+    "title_clean": "Butterfly Equity acquires CPG flexible packaging firm ePac",
+    "publisher": "PEI Private Equity",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "africabusinessplus.com"
-    ],
-    "relevance_score": 27,
-    "is_relevant": false,
-    "deal_terms_hit": [
-      "merger",
-      "merge"
-    ],
-    "fmcg_terms_hit": [],
-    "companies_hit": [],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Other / Diversified",
-    "relevance_reason": "deal=5(merger,merge); fmcg=0; companies=0"
-  },
-  {
-    "title": "Leading CPG Brokerage Harvest Group Acquires Good Peeps Retail Media Agency - Forbes",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNTNHY240Tlg5RG51bER5dF9iMTdJbTNBQ012S1p2TjRlTlh4SjR0LWMycWtNbTN2R3phM2IxTWtMaXZWdlFmUGhIV0p3TE0xUWU3Znc1Rzh2a3RIWk9raXhMaFAtVk5Ccmd1MGtITm9Xemx1SklZb1JjNEhBWG9tWEZkbkExWm1rWlRJSmtHemYyaGJWWWpNcUZNZ0lQWEJpSWEwbFNlMjZWZHhpaVZvVm9qcU5IbHB1aGRhaXR4WjhYUHJvZ1lkOQ?oc=5",
-    "summary": "Leading CPG Brokerage Harvest Group Acquires Good Peeps Retail Media Agency Forbes",
-    "published": "2026-11-23T13:15:00+00:00",
-    "source_name": "Forbes",
-    "query": "consumer packaged goods acquisition",
-    "title_clean": "Leading CPG Brokerage Harvest Group Acquires Good Peeps Retail Media Agency",
-    "publisher": "Forbes",
-    "domain": "news.google.com",
-    "credibility": 1.0,
-    "credibility_reason": "Tier 1 (wire/financial/primary): publisher 'forbes'",
-    "dup_count": 1,
-    "also_reported_by": [
-      "Forbes"
+      "PEI Private Equity"
     ],
     "relevance_score": 42,
     "is_relevant": true,
@@ -153,11 +222,104 @@
       "cpg"
     ],
     "companies_hit": [],
+    "acquirer": "Butterfly Equity",
+    "target": "CPG",
+    "deal_value": "",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=3; companies=0"
+  },
+  {
+    "title": "Restart Life Introduces LTO Brands Program, Leveraging Manufacturing Facility for CPG Rollouts - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNbE8yY3V4WVVEMDd6cFR3QXNRSC1HMzc5cEtBeFMtU3NvRWl0a2h1X21HNElUa2JtMHliajZIMnktZ3FhdEFwMFhrQ3VqekFLY2tERjM3QTlmWmRuUjZCc3pZMWNBLUdkLUNWRDZzeWdBMDM1U1lfLUxTQ3R3dktnd3J0dXRIMnNFRXJSQlRSUnNvOGR0N25WX0Faa08xZXFFSGEwS1FrcWJGWGtGQ01NM21ib3dmTkc4MTlya2QwQm1ZMTEyMkxpT1BENGNVcExaTlhZdXJzdXpjaFpla3prSnA3bVZBcmVkTENqLQ?oc=5",
+    "summary": "Restart Life Introduces LTO Brands Program, Leveraging Manufacturing Facility for CPG Rollouts TradingView",
+    "published": "2026-11-24T11:00:00+00:00",
+    "source_name": "TradingView",
+    "query": "consumer packaged goods acquisition",
+    "title_clean": "Restart Life Introduces LTO Brands Program, Leveraging Manufacturing Facility for CPG Rollouts",
+    "publisher": "TradingView",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "TradingView"
+    ],
+    "relevance_score": 10,
+    "is_relevant": false,
+    "deal_terms_hit": [],
+    "fmcg_terms_hit": [
+      "cpg"
+    ],
+    "companies_hit": [],
     "acquirer": "",
     "target": "",
     "deal_value": "",
     "category": "Other / Diversified",
+    "relevance_reason": "deal=0(-); fmcg=3; companies=0"
+  },
+  {
+    "title": "Adventure Ready Brands Acquires CleanLife No Rinse to Expand Personal Care Portfolio - citybiz",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPT3pRZGFGOEMwV0tocUkzNEFzbDJUeXotbzB1aHc3d21ZVGlUN2ZkSjVEZU43RHdGdFROLTd0OXFRMHJvelA0ZTNHeVhEOGRrQlUxVjJnR0RiVjM0UlZPVklaU3J1elRrdFZvb2pQb2tOSTdPZElxQ0dXejNBV09JR2tTci1ZeE42QnFNRjNYQWxOUUFyS091YjRqNDRoczBvbVNXS2VQT19OajR0MjBsbmhHMXl6ZTcwaGNfVmFzU1U?oc=5",
+    "summary": "Adventure Ready Brands Acquires CleanLife No Rinse to Expand Personal Care Portfolio citybiz",
+    "published": "2026-10-27T07:00:00+00:00",
+    "source_name": "citybiz",
+    "query": "personal care brand acquisition",
+    "title_clean": "Adventure Ready Brands Acquires CleanLife No Rinse to Expand Personal Care Portfolio",
+    "publisher": "citybiz",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 2,
+    "also_reported_by": [
+      "citybiz"
+    ],
+    "relevance_score": 42,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "acquire",
+      "acquires"
+    ],
+    "fmcg_terms_hit": [
+      "personal care"
+    ],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
     "relevance_reason": "deal=6(acquire,acquires); fmcg=3; companies=0"
+  },
+  {
+    "title": "Entrepreneurial Equity Partners acquires frozen breakfast foods provider from Encore - PEI Private Equity",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTnhQR202U2wzck1vMTl0YVE1WGdWdnJYMHNLLW9XNGxCMmNCbUdKWHF5eHl0RVRzVHBjbTZueHlPMWZmTXNZcEJoeFJxSWYzckdoYTZDQ0o2MDJucE0wVktXMzlLczJheUI0U09SVzBWenNDaTZBSmNVdzBwUDdWR3hmLUgwWUk5dGJIZUZtLUo4QTk1WWpqVWpsSjJXLU5LaWVqMUE2N3FkNERSUWZyenI4Y2YzeU1zWE9iTEtsUDBUUHY4bjhB?oc=5",
+    "summary": "Entrepreneurial Equity Partners acquires frozen breakfast foods provider from Encore PEI Private Equity",
+    "published": "2026-10-23T08:45:51+00:00",
+    "source_name": "PEI Private Equity",
+    "query": "consumer packaged goods acquisition",
+    "title_clean": "Entrepreneurial Equity Partners acquires frozen breakfast foods provider from Encore",
+    "publisher": "PEI Private Equity",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "PEI Private Equity"
+    ],
+    "relevance_score": 35,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "acquire",
+      "acquires"
+    ],
+    "fmcg_terms_hit": [
+      "food"
+    ],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Food",
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=1; companies=0"
   },
   {
     "title": "Future of Wellness 2027: Inside the $2.7 trillion takeover - McKinsey & Company",
@@ -191,170 +353,105 @@
     "relevance_reason": "deal=3(takeover); fmcg=1; companies=0"
   },
   {
-    "title": "McLane Company to Acquire Willow Run Foods, Expanding Restaurant Distribution Across Northeast - citybiz",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRnUxVklyQlVOOTJRb2wtcTE5c0NjLXJrT2NZcXlBVTZ5NUJPMW1lemE5VDRMNHFMMGQySm9ZNnVtbGpiSW1pTFdTWVEtU19Va09sUDJQclBpdzBrbUxyd3ZRS0oyNjVHLTdvbnZvZl9JTFpob185RnFXVWVCWjJ1dFFNSlF2bWdYNFZJaFBIeHRqbzd0eWRiSEtuYk5kZzhVdnpNTVpuNkJxWkttWk1lcjdEbEpkbjJydWZkRzhYbXVoTm9kTHczdFRDc3g?oc=5",
-    "summary": "McLane Company to Acquire Willow Run Foods, Expanding Restaurant Distribution Across Northeast citybiz",
-    "published": "2026-11-20T13:46:21+00:00",
-    "source_name": "citybiz",
+    "title": "Alliant Launches PurchaseCore, Expanding Predictive Consumer Purchase Intelligence - Marketing Communication News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMlNDX2Zqb1RKajRlWkxxT0pzWWd4dGNCRlRMUDlCX0t0bi1icUdiMk1ibjhTMXc1dHdvSExBb0FSaXdKaVVJTTJlYUpiVmYyY21JZ2N1TUhrcTl0clFKaDROZ3hZSjJTUUo4TjFmcVZaN3k0djI5TXhjRVRISF9KdEFsZTZweVNjRVRQSEtUb3lyRmZ1WWNTdExKc2pDU2NzUEZ6bnd3X0xlQQ?oc=5",
+    "summary": "Alliant Launches PurchaseCore, Expanding Predictive Consumer Purchase Intelligence Marketing Communication News",
+    "published": "2026-10-26T07:00:00+00:00",
+    "source_name": "Marketing Communication News",
     "query": "consumer packaged goods acquisition",
-    "title_clean": "McLane Company to Acquire Willow Run Foods, Expanding Restaurant Distribution Across Northeast",
-    "publisher": "citybiz",
+    "title_clean": "Alliant Launches PurchaseCore, Expanding Predictive Consumer Purchase Intelligence",
+    "publisher": "Marketing Communication News",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "citybiz"
+      "Marketing Communication News"
     ],
-    "relevance_score": 19,
-    "is_relevant": false,
-    "deal_terms_hit": [
-      "acquire"
-    ],
-    "fmcg_terms_hit": [
-      "food"
-    ],
-    "companies_hit": [],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Food",
-    "relevance_reason": "deal=3(acquire); fmcg=1; companies=0"
-  },
-  {
-    "title": "9 Important CPG Industry Trends (2024 & 2025) - Exploding Topics",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ObjJzV0RtSU9LREJ2RW81ZWFsSmYxanhGdXpoRHpBNHlRa3pMTVhaVUxJcFcyMWxlNVdKUTlZNHdpcFFDV3d0VGh3VjA4TDk2TV9tZmhaYk45TUtkSktvcVZ3?oc=5",
-    "summary": "9 Important CPG Industry Trends (2024 & 2025) Exploding Topics",
-    "published": "2026-10-23T07:00:00+00:00",
-    "source_name": "Exploding Topics",
-    "query": "consumer packaged goods acquisition",
-    "title_clean": "9 Important CPG Industry Trends (2024 & 2025)",
-    "publisher": "Exploding Topics",
-    "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
-    "also_reported_by": [
-      "Exploding Topics"
-    ],
-    "relevance_score": 10,
+    "relevance_score": 0,
     "is_relevant": false,
     "deal_terms_hit": [],
-    "fmcg_terms_hit": [
-      "cpg"
-    ],
+    "fmcg_terms_hit": [],
     "companies_hit": [],
     "acquirer": "",
     "target": "",
     "deal_value": "",
     "category": "Other / Diversified",
-    "relevance_reason": "deal=0(-); fmcg=3; companies=0"
+    "relevance_reason": "deal=0(-); fmcg=0; companies=0"
   },
   {
-    "title": "Rockwell Automation to Acquire AGILOX to Expand Autonomous Mobile Robot Business - Machine Maker",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWkQ5U0FPbFM4MXdZWWoxM0w3S0JLcGJkM2F4eXZHeHViZW5zSWN2RmV6R2ZObktpSEhNT0NHX2JNenZocDlhQTVMTVEzbnk0dnRzU01TcXFSYTROVDdVZEtUcmNNODFPTEp2MU5STVRCd3FsZ2hpX1FicVNBaVQ2OW1kUlRidU1HN3JqUmJGcDNLYlNoT3ZmdUlhNWpBZmtSNEdCV21UQVpfS2tqUS1QcHllQ0I?oc=5",
-    "summary": "Rockwell Automation to Acquire AGILOX to Expand Autonomous Mobile Robot Business Machine Maker",
-    "published": "2026-11-21T07:52:50+00:00",
-    "source_name": "Machine Maker",
-    "query": "consumer packaged goods acquisition",
-    "title_clean": "Rockwell Automation to Acquire AGILOX to Expand Autonomous Mobile Robot Business",
-    "publisher": "Machine Maker",
+    "title": "Alantra advises Perrigo on the carve-out and sale of Medgenix - Alantra",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObG1yOXRCazRIXzRiYmtJOG5OTEE1MmlCUlhCNUo1QUhSN1BjRFhib28wdHU3M2Y5RjBicDk4bUlleVRmWUNUaFRzbkNqQVZJcFEyOU8zY2F5bFlPNFN6MFFHS21LNDJxd1Z2TFRqYjJUVlZxTFh4TnZ6UHVaU0VPVS1SV1NmMml3X0l2Z3dua0JmQU9VVHVmTE1jUVptbU13a05F?oc=5",
+    "summary": "Alantra advises Perrigo on the carve-out and sale of Medgenix Alantra",
+    "published": "2026-11-03T15:01:00+00:00",
+    "source_name": "Alantra",
+    "query": "consumer goods M&A deal",
+    "title_clean": "Alantra advises Perrigo on the carve-out and sale of Medgenix",
+    "publisher": "Alantra",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "Alantra"
+    ],
+    "relevance_score": 22,
+    "is_relevant": false,
+    "deal_terms_hit": [
+      "sale of",
+      "carve-out"
+    ],
+    "fmcg_terms_hit": [],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=4(sale of,carve-out); fmcg=0; companies=0"
+  },
+  {
+    "title": "The Evolving M&A Regulatory Landscape: Managing Risk In Consumer Products & Retail - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaU1VRUF4X3U4VEdENTl6VUVQa2QxanBqY3RyRGxoRjRBMEdXWHhmbTV6RF9HT3lNSVh2cGt6eHI5QXFHUEpydDM1MWF0VDlZU2VfVThXUExsUkxkTHR5aTE4Yk1IeXBsTHo3QUJlNlBzeXZaZkNtT0pqTUd2b1B2QWp4Nm5VR0cydklGWG5pcnE4YlU1Sk9xaGVteEc5SXRyemtGQjVPM2s2cHhVbEsyZFYtVGVSS21BYVJUblRrR2o5NGRHejl1dHI0ZG1TRXQ5WGtVdGI2WVR5ZzVnd1h5SG9pSW1MMU1IY3FNaDlkR0Zteklw?oc=5",
+    "summary": "The Evolving M&A Regulatory Landscape: Managing Risk In Consumer Products & Retail Legal 500",
+    "published": "2026-11-04T13:29:13+00:00",
+    "source_name": "Legal 500",
+    "query": "consumer goods M&A deal",
+    "title_clean": "The Evolving M&A Regulatory Landscape: Managing Risk In Consumer Products & Retail",
+    "publisher": "Legal 500",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 2,
     "also_reported_by": [
-      "Machine Maker",
-      "Manufacturing Today India"
+      "Legal 500",
+      "Mortgage News Daily"
     ],
-    "relevance_score": 16,
-    "is_relevant": false,
-    "deal_terms_hit": [
-      "acquire"
-    ],
-    "fmcg_terms_hit": [],
-    "companies_hit": [],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Other / Diversified",
-    "relevance_reason": "deal=3(acquire); fmcg=0; companies=0"
-  },
-  {
-    "title": "Coca-Cola HBC lists on JSE with R341 billion market capitalisation - thenational.co.za",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZExkVGFPNGdDTUplM0FQSmY4amVwWTFQd1cxeURmV0V6Sy1OVjV2SFc3LXFDUnZkeFp5RGVmWnA4RXRsbkxLSy1mTkJfTDlseTVOS2lRSURXUzZEV09NM0d1TUZpOHV4VjNkLWg4UWxJOU9qc3pJRmNXVTJIYTNPSzdxYk9QV1RXejBoMGdVS054dE16U25WMGhMazNaRzdPYUNKU0IzMlVjb0VNWWc?oc=5",
-    "summary": "Coca-Cola HBC lists on JSE with R341 billion market capitalisation thenational.co.za",
-    "published": "2026-11-23T14:00:00+00:00",
-    "source_name": "thenational.co.za",
-    "query": "consumer packaged goods acquisition",
-    "title_clean": "Coca-Cola HBC lists on JSE with R341 billion market capitalisation",
-    "publisher": "thenational.co.za",
-    "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
-    "also_reported_by": [
-      "thenational.co.za"
-    ],
-    "relevance_score": 6,
+    "relevance_score": 0,
     "is_relevant": false,
     "deal_terms_hit": [],
     "fmcg_terms_hit": [],
-    "companies_hit": [
-      "coca-cola"
-    ],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "341 billion",
-    "category": "Other / Diversified",
-    "relevance_reason": "deal=0(-); fmcg=0; companies=1"
-  },
-  {
-    "title": "Utz Brands (UTZ) Acquisition by Intersnack Group Finalized at $1 - GuruFocus",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1sZEhOSGo5clY1M2xPNHVHa3NfZGZiNVdRRERmN1BSSGFEcnNiamdTWUN6WThMUlQxclBMY0NPeFpsa0hETmFIaHFnVllGQmI2WElld21GWXdqUF9HcVdSZkZUdmtkSm0xTk5yUVFSVkhCNTFKbjNHdEZ2dlZjNjNGYjVHNTlrcEI5RTVLQjRlZWhnZ1MyQWJvNk01T29DdXJINWxqN3lWM1lFUTd5SU5nYw?oc=5",
-    "summary": "Utz Brands (UTZ) Acquisition by Intersnack Group Finalized at $1 GuruFocus",
-    "published": "2026-11-20T14:33:05+00:00",
-    "source_name": "GuruFocus",
-    "query": "consumer packaged goods acquisition",
-    "title_clean": "Utz Brands (UTZ) Acquisition by Intersnack Group Finalized at $1",
-    "publisher": "GuruFocus",
-    "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
-    "also_reported_by": [
-      "GuruFocus"
-    ],
-    "relevance_score": 23,
-    "is_relevant": false,
-    "deal_terms_hit": [
-      "acquisition"
-    ],
-    "fmcg_terms_hit": [
-      "snack"
-    ],
     "companies_hit": [],
     "acquirer": "",
     "target": "",
     "deal_value": "",
-    "category": "Food",
-    "relevance_reason": "deal=3(acquisition); fmcg=2; companies=0"
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=0(-); fmcg=0; companies=0"
   },
   {
-    "title": "The Evolving M&A Regulatory Landscape: Managing Risk in Consumer Products & Retail - Arnold & Porter",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcUtxVGtTc055WmFUY1pLaHlVZXdsd3lPUGV5TElsd0NwZVRkUThSNHg0UXN4ZnRTQUthZVZrT0hlNUVrQ1lCdlBhM1VncllKMFEtTDF5MnNKQ1JsWEFQaHhQQVR4T25pZHczdXFxcXQxT1RxU3A2WGRUaXFRNVM4UjUyZ1h5LURudVFNNmxrTVBCVTdyQUlzbnV5Y2kzb3c4MFVxNHljWVR0LTdlQVJ2aFA0cmMyOS1weVhXazJheU9JTTBHOWdvRl92X3pwbm8xMEJIVQ?oc=5",
-    "summary": "The Evolving M&A Regulatory Landscape: Managing Risk in Consumer Products & Retail Arnold & Porter",
-    "published": "2026-10-15T07:00:00+00:00",
-    "source_name": "Arnold & Porter",
+    "title": "Consumer markets in transition: Focus, scale and opportunities in a changing landscape - PwC Nederland",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRXUxbmMxWkFnYUNRUDNGNTVfQUFFRUN3bHVNRmR6QUd4Z0ZtWTRRSzNsb0pXTnAwMDk2dU0yRks1WHJEZHdsS3ZfS2dEQzA1cG1TSVBfQklmamlIWm4tTEJJX1BldDBUbEEtMHpFc1dydnVtQkRvb1huRnpuTXZsSHNmeEJSVDlHRWxGNm9xSVNJS3JyVjJ6Q0xDNGdQV3kteVF6TkM2bFktR1U5eGV4VjlvMURNczAzQ0NBdUwyeEp3UzlBXzBTb1l2bDhFekhoNUNvb2pEbkNLNGl1NGE2dg?oc=5",
+    "summary": "Consumer markets in transition: Focus, scale and opportunities in a changing landscape PwC Nederland",
+    "published": "2026-10-21T04:56:32+00:00",
+    "source_name": "PwC Nederland",
     "query": "consumer goods M&A deal",
-    "title_clean": "The Evolving M&A Regulatory Landscape: Managing Risk in Consumer Products & Retail",
-    "publisher": "Arnold & Porter",
+    "title_clean": "Consumer markets in transition: Focus, scale and opportunities in a changing landscape",
+    "publisher": "PwC Nederland",
     "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "credibility": 0.75,
+    "credibility_reason": "Tier 2 (trade press): publisher 'pwc nederland'",
     "dup_count": 1,
     "also_reported_by": [
-      "Arnold & Porter"
+      "PwC Nederland"
     ],
     "relevance_score": 0,
     "is_relevant": false,
@@ -399,36 +496,34 @@
     "relevance_reason": "deal=6(acquire,acquires); fmcg=0; companies=0"
   },
   {
-    "title": "Church & Dwight to Acquire 45% Stake in Curly Hair Care Brand BALI CURLS - Oui Speak Fashion (OSF)",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xaWwyVDdpMVJqdjN6UFF0VlFWQjJMdTQ3eDNkRFBYV2c2eDFfdGgwX2NIbHA0bkNCeXdRQUJ0c19qaW1aQmRxYVN5WkVhbHZZOTVkQ1NyVW5jUnlsaXJrT3ZMZHVPM3ZsRTVZ?oc=5",
-    "summary": "Church & Dwight to Acquire 45% Stake in Curly Hair Care Brand BALI CURLS Oui Speak Fashion (OSF)",
-    "published": "2026-11-23T15:10:08+00:00",
-    "source_name": "Oui Speak Fashion (OSF)",
+    "title": "Deals tracker: Labcorp to acquire select assets of Mako Medical - Modern Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
+    "summary": "Deals tracker: Labcorp to acquire select assets of Mako Medical Modern Healthcare",
+    "published": "2026-11-29T22:39:27+00:00",
+    "source_name": "Modern Healthcare",
     "query": "personal care brand acquisition",
-    "title_clean": "Church & Dwight to Acquire 45% Stake in Curly Hair Care Brand BALI CURLS",
-    "publisher": "Oui Speak Fashion (OSF)",
+    "title_clean": "Deals tracker: Labcorp to acquire select assets of Mako Medical",
+    "publisher": "Modern Healthcare",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "Oui Speak Fashion (OSF)"
+      "Modern Healthcare"
     ],
-    "relevance_score": 33,
-    "is_relevant": true,
+    "relevance_score": 22,
+    "is_relevant": false,
     "deal_terms_hit": [
       "acquire",
-      "stake in"
+      "deal"
     ],
     "fmcg_terms_hit": [],
-    "companies_hit": [
-      "church & dwight"
-    ],
+    "companies_hit": [],
     "acquirer": "",
     "target": "",
     "deal_value": "",
     "category": "Other / Diversified",
-    "relevance_reason": "deal=5(acquire,stake in); fmcg=0; companies=1"
+    "relevance_reason": "deal=4(acquire,deal); fmcg=0; companies=0"
   },
   {
     "title": "JBS Enters Personal Care Market with Flora Acquisition - Business Wire",
@@ -445,7 +540,7 @@
     "dup_count": 2,
     "also_reported_by": [
       "Business Wire",
-      "Market.us"
+      "Personal Care Insights"
     ],
     "relevance_score": 26,
     "is_relevant": false,
@@ -495,114 +590,22 @@
     "relevance_reason": "deal=6(acquire,acquires); fmcg=3; companies=0"
   },
   {
-    "title": "Is Puig set to acquire Parfums de Marly? - Cosmetics Business",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9wTlIySDZobUd3a3ZVVVZiZmtDRlJHWnpCb1ZncmxFTjh0amZJbE5tVVFVUHV4WVVmcV9VdDhNbEpBY0JERXBFRklTdERVQzZmdGFkeUcwc19VMjRtQXNZX0pNWUw1WmlVdzgzellkZXZxdWlkV1hMbA?oc=5",
-    "summary": "Is Puig set to acquire Parfums de Marly? Cosmetics Business",
-    "published": "2026-11-19T12:01:24+00:00",
-    "source_name": "Cosmetics Business",
-    "query": "beauty brand acquired",
-    "title_clean": "Is Puig set to acquire Parfums de Marly?",
-    "publisher": "Cosmetics Business",
-    "domain": "news.google.com",
-    "credibility": 0.75,
-    "credibility_reason": "Tier 2 (trade press): publisher 'cosmetics business'",
-    "dup_count": 1,
-    "also_reported_by": [
-      "Cosmetics Business"
-    ],
-    "relevance_score": 23,
-    "is_relevant": false,
-    "deal_terms_hit": [
-      "acquire"
-    ],
-    "fmcg_terms_hit": [
-      "cosmetics"
-    ],
-    "companies_hit": [],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Beauty & Personal Care",
-    "relevance_reason": "deal=3(acquire); fmcg=2; companies=0"
-  },
-  {
-    "title": "How Beauty Brands Acquire & Engage Customers Using Beauty Tech - www.perfectcorp.com",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR25JdDJIWmRndXNubTBjUGNERHVCV0tmN21iYUJNX1pjcWtfZHZOOExhTDYyVWxhNVdwaDhqT1NxS2lmTVVTVW9Mek1KczNheWZfa3BRdHNpc1ByUHFjQlI4c0R0WVBaaFg3OU9HWmQ4b2ROQlQzREtnaEROWkxfd3hQSlF0eVE5R2MyV0RwZF9SUWYtVEttcU5BUG1kUQ?oc=5",
-    "summary": "How Beauty Brands Acquire & Engage Customers Using Beauty Tech www.perfectcorp.com",
-    "published": "2026-11-13T08:00:00+00:00",
-    "source_name": "www.perfectcorp.com",
-    "query": "beauty brand acquired",
-    "title_clean": "How Beauty Brands Acquire & Engage Customers Using Beauty Tech",
-    "publisher": "www.perfectcorp.com",
+    "title": "Marubeni to Proceed with the Acquisition of Interests in iFamilySC Co., Ltd., a Leading Beauty and Personal Care Company in South Korea - Marubeni Corporation",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcVIxb01FZkUzclVYaVZsN2Y5OGVRNERDTFQtM2F0anI4SUUwcnlCcWRET1h6YnQ3ZUtiMHJ5RlNJQ3NhRU85Z19mbkdsZUM3bkY5b3N4bDZOQXV0a2w2TFpWR21tNzA?oc=5",
+    "summary": "Marubeni to Proceed with the Acquisition of Interests in iFamilySC Co., Ltd., a Leading Beauty and Personal Care Company in South Korea Marubeni Corporation",
+    "published": "2026-10-23T07:00:00+00:00",
+    "source_name": "Marubeni Corporation",
+    "query": "personal care brand acquisition",
+    "title_clean": "Marubeni to Proceed with the Acquisition of Interests in iFamilySC Co., Ltd., a Leading Beauty and Personal Care Company in South Korea",
+    "publisher": "Marubeni Corporation",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
+    "dup_count": 3,
     "also_reported_by": [
-      "www.perfectcorp.com"
-    ],
-    "relevance_score": 23,
-    "is_relevant": false,
-    "deal_terms_hit": [
-      "acquire"
-    ],
-    "fmcg_terms_hit": [
-      "beauty"
-    ],
-    "companies_hit": [],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Beauty & Personal Care",
-    "relevance_reason": "deal=3(acquire); fmcg=2; companies=0"
-  },
-  {
-    "title": "FMCG majors in race for big bite of snacks brand Farmley - The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSFRmVUlHdGdFZzBUbE1qb3M4UzRsMHhDd09Dc2R2cjB5T2wxdHl1UlBTZWVmUDFvaWdBYWJFVk1CWUU2bGRudE1DeHl1cnRrVmlyY2dUQVZSaDlqbVppNWNfMlY1Z25MRWZYZEQ2WGdrOG44N0VyZFF0QUFheHN5SXpRTVRseS1FU2FlTGdHNmxhUVJnTlBEYzFUVGhscnVBT1BROFBONVdvSjc3UU1qc24wd1lGdGJlOXdlQTJzX2xMZFZCTGNhTDBxQ2dZTnVzVjM4Xy1QSGlhMTJWUlJrZDdjRzhNelU3dHFESjg2WdIB9AFBVV95cUxQeHc4R0pfMXl2bFBwZkR5MVZ4SWhZc3ptc2hfX0FYcVZYQ1lzWlplTXB2cFloeGVaLVczTU83RWhkd0FlaWZtYW9XM0Y2eEd2dTdxMEVLbW0yUUN2cEtZQUNiNVJHS2daWUxQYXFzNlN6Y2hNYl84TlRLVXJZODgzaUdwbnZXWUNaUTNwMFRrR2p2cktWWmNtcHRNNllrOWE1eWJwakFCZjcxX2x2UlVwcjdqblE1eE0tdGM3UkVCQVVUWlBRNW5VbGRUbDN3b3VuMjBQbkY3ZHlqeGVRbVAwbnBqVW8tM09leGFvakd3Ry02UnVQ?oc=5",
-    "summary": "FMCG majors in race for big bite of snacks brand Farmley The Economic Times",
-    "published": "2026-10-12T07:00:00+00:00",
-    "source_name": "The Economic Times",
-    "query": "FMCG D2C brand stake acquisition",
-    "title_clean": "FMCG majors in race for big bite of snacks brand Farmley",
-    "publisher": "The Economic Times",
-    "domain": "news.google.com",
-    "credibility": 1.0,
-    "credibility_reason": "Tier 1 (wire/financial/primary): publisher 'the economic times'",
-    "dup_count": 2,
-    "also_reported_by": [
-      "Sahi",
-      "The Economic Times"
-    ],
-    "relevance_score": 23,
-    "is_relevant": false,
-    "deal_terms_hit": [],
-    "fmcg_terms_hit": [
-      "fmcg",
-      "snack",
-      "snacks"
-    ],
-    "companies_hit": [],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Food",
-    "relevance_reason": "deal=0(-); fmcg=7; companies=0"
-  },
-  {
-    "title": "JBS enters beauty market with US$542 M Flora acquisition. - Personal Care Insights",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXl2MUFlaFpVeGQyVWU0cENielF1SDU5a2ZwRDhmNTVxY1N4em5fNVIxc3g0SnVFMUx1a2ZyRmw5MGp4eEpzeDVvVjNUTkNTdnZFZlFhb1ZuTEMxRkMyN0xCTlpfdE5KeXJDN1NNX1dlYWR2b3F5akg5cndTT0V4Vg?oc=5",
-    "summary": "JBS enters beauty market with US$542 M Flora acquisition. Personal Care Insights",
-    "published": "2026-11-13T16:34:35+00:00",
-    "source_name": "Personal Care Insights",
-    "query": "household products company acquisition",
-    "title_clean": "JBS enters beauty market with US$542 M Flora acquisition.",
-    "publisher": "Personal Care Insights",
-    "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
-    "also_reported_by": [
-      "Personal Care Insights"
+      "Global Brands Magazine",
+      "Market.us",
+      "Marubeni Corporation"
     ],
     "relevance_score": 32,
     "is_relevant": true,
@@ -621,54 +624,55 @@
     "relevance_reason": "deal=3(acquisition); fmcg=5; companies=0"
   },
   {
-    "title": "Wipro Consumer Care targets ₹20,000 crore revenue by FY30; steps up household products push - BusinessLine",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOSlJwcGxzSU9LZ2h1RUZyUlQ3TXFzUTROZ0NtaUtTbjRFaFRsTlY2NUpIcUVkTmF2U0Z2bDFsU1pOVDU5TnhnZVJTSGlnV21TQjg0WGNlNTZxdzRBUExMbXF6cjhjdDF5anNjcW9GUGotY21memNDbnUybHh1cmZPREtfakRKUUVJX0Rob2ExMVMxYUdLWlpVTGhFM0o2VUZyRmNHcmlHYXJPclBXVTNwVHZ0eG5fcWh1Yk9ockxnMllXY2tVS2IxWGVCZHNQM0YtTjFmb0tZdVhzc1RicW5PYmVPR2daeEkzRjlV0gHyAUFVX3lxTFB6N2RuNTItelp3SUZvU3NrQlBUeEFTc1BaNXBJMzVUV0UwWVdHWGxjZVcyVnRkQkhRWDFLNHBxZHlIS1BBNC16NzFNU0FoV21kTmd2SEhXeFF4Z0NYTXpabEdHb2xmMnZ5SURMZ1JBczZJN3c3TFJ0N0RhQTVoTktBLXNhR1pHSHlDU2RlRGJjNV9Zb2h2QnBPZ0ljTlppSFJWVHp3cFd0RjVsMVMyQVZXM0NzQXlUMVZNNHhlTUhJVXlDaHYySDNGRWQ5bndyMy15QWVRdHZDVnI3OGI2LW93YVdYWFhDaGJGRDdKREFjTGZn?oc=5",
-    "summary": "Wipro Consumer Care targets ₹20,000 crore revenue by FY30; steps up household products push BusinessLine",
-    "published": "2026-11-03T08:00:00+00:00",
-    "source_name": "BusinessLine",
-    "query": "household products company acquisition",
-    "title_clean": "Wipro Consumer Care targets ₹20,000 crore revenue by FY30; steps up household products push",
-    "publisher": "BusinessLine",
+    "title": "JBS entering personal care, media markets - WATTPoultry.com",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYU94Yk1uTjRqTm5QYnVZcDVJNHRVckNBY0s5TVdlaDYxYjd4U0VGTnFQal9HMXNXVGJZelVqOFBwQ21DMmZ2YWxxQmRjVk8tT3A4Rk1YRU4tRmlRSVdVZHJFWmZsczc4dks4bWQtZEFfT2l6aEJvTThLZDcxbndOWTJ1dnFVaWFIZVVwNEtyYk4waHBPU3FlTUY0bDRycjcwb0VuY0Z2bTA1ODFBVzlmVG9udWtKSV9GeXc?oc=5",
+    "summary": "JBS entering personal care, media markets WATTPoultry.com",
+    "published": "2026-11-10T08:00:00+00:00",
+    "source_name": "WATTPoultry.com",
+    "query": "personal care brand acquisition",
+    "title_clean": "JBS entering personal care, media markets",
+    "publisher": "WATTPoultry.com",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "BusinessLine"
+      "WATTPoultry.com"
     ],
-    "relevance_score": 6,
+    "relevance_score": 10,
     "is_relevant": false,
     "deal_terms_hit": [],
     "fmcg_terms_hit": [
-      "household products"
+      "personal care"
     ],
     "companies_hit": [],
     "acquirer": "",
     "target": "",
-    "deal_value": "20,000 crore",
-    "category": "Home & Household Care",
-    "relevance_reason": "deal=0(-); fmcg=2; companies=0"
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=0(-); fmcg=3; companies=0"
   },
   {
-    "title": "Cedo expands Italy presence with Sacme acquisition - Plastics News",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOczF6V2RUNnNaSDQ0R0tBazRHZXV0ZmVtZjBrOXZFRm1wb3NBa21PM1BqOVE2UFJaRXdLbmlESm9NeFFkWEZBcGc5RkhUT3k0dFA0QU50RDlzNjJXNFYwV2xKaGZ3amZvRjMtQkZ3cFM1THVBM3FKbTJ6SlNzck9NV1dZX0RoX2tBUDRKLUZzb0ctUUtx?oc=5",
-    "summary": "Cedo expands Italy presence with Sacme acquisition Plastics News",
-    "published": "2026-11-23T12:12:00+00:00",
-    "source_name": "Plastics News",
-    "query": "household products company acquisition",
-    "title_clean": "Cedo expands Italy presence with Sacme acquisition",
-    "publisher": "Plastics News",
+    "title": "Avista-backed WellSpring acquires skin care brands DerMend and Recticare - PEI Private Equity",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWHJVU3hEdnptdEFsYUdfQWVTUXVHQjhjaTVRQXA2YjJFaVZrZWMyRVdFT1BaQTdFSFV0UFBscGhTLUUwVGlEVTFUSXB1N3RtTTZVLUtBa2t2UFlNcjgyaV9Tc2FxbklYdWVMMEdfblM3cFdjMERjbnlYRkdCTS1hMGJhX2QzZUNfaExtam5Cc3dQSWpSSUlkaVhMSXg3a3V1ejhhNFM5c2NIYkFvN2NnMjM0N1Jfd1U?oc=5",
+    "summary": "Avista-backed WellSpring acquires skin care brands DerMend and Recticare PEI Private Equity",
+    "published": "2026-11-04T23:17:55+00:00",
+    "source_name": "PEI Private Equity",
+    "query": "personal care brand acquisition",
+    "title_clean": "Avista-backed WellSpring acquires skin care brands DerMend and Recticare",
+    "publisher": "PEI Private Equity",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "Plastics News"
+      "PEI Private Equity"
     ],
-    "relevance_score": 16,
+    "relevance_score": 32,
     "is_relevant": false,
     "deal_terms_hit": [
-      "acquisition"
+      "acquire",
+      "acquires"
     ],
     "fmcg_terms_hit": [],
     "companies_hit": [],
@@ -676,36 +680,258 @@
     "target": "",
     "deal_value": "",
     "category": "Other / Diversified",
-    "relevance_reason": "deal=3(acquisition); fmcg=0; companies=0"
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=0; companies=0"
   },
   {
-    "title": "KPS Capital Partners: €2.4 Billion MM Packaging Acquisition To Establish Independent Global Packaging Business - Pulse 2.0",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcjVBX2JTUV90c0tlU2FJa05ZdzYyeHpJUEFTZ1F2bWhDWUJLaW1nREx0aVN0Tmd0SWhVMnA0ZDJhQ0pCakxzZVRFY0JuZDU5aUFBTzhDd2NKTDdMZUQwV0wwU0JQZGJhQ0ZCT2FtUVJxM3ZhUzRqVVpxYXdua2JQcGJiN21KMVNTZzFSeEtSb0N2ZzFZdXRPVXkzYnJSNFEwWnEyVmVVMmdhNEhVLVV6eEdaM000TGlZUXhpYlc3SDVlWmM5NnA2Tg?oc=5",
-    "summary": "KPS Capital Partners: €2.4 Billion MM Packaging Acquisition To Establish Independent Global Packaging Business Pulse 2.0",
-    "published": "2026-11-10T12:27:25+00:00",
-    "source_name": "Pulse 2.0",
-    "query": "household products company acquisition",
-    "title_clean": "KPS Capital Partners: €2.4 Billion MM Packaging Acquisition To Establish Independent Global Packaging Business",
-    "publisher": "Pulse 2.0",
+    "title": "Church & Dwight takes stake in Bali as hair care attracts buyers - Personal Care Insights",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOTd4Rzg1Wlg3bnptclAyamdzS2NHWXlOU2c2dFJyS3FKM2ItbU9xQ3MxWmZGTXpxbm1LT3h3Zm8yTkE5TjU2SFh4RXJ1azZRaW9FRDZJZmE1UERkY3Y2VnBCUm56NnI2bkZ1NF9fWFlweFdXa2otYUVLTnAtQUVXcUExREIyNEx3VFkxalVBZXZFR2xTWjRJ?oc=5",
+    "summary": "Church & Dwight takes stake in Bali as hair care attracts buyers Personal Care Insights",
+    "published": "2026-11-18T14:53:48+00:00",
+    "source_name": "Personal Care Insights",
+    "query": "personal care brand acquisition",
+    "title_clean": "Church & Dwight takes stake in Bali as hair care attracts buyers",
+    "publisher": "Personal Care Insights",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "Pulse 2.0"
+      "Personal Care Insights"
+    ],
+    "relevance_score": 27,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "stake in"
+    ],
+    "fmcg_terms_hit": [
+      "personal care"
+    ],
+    "companies_hit": [
+      "church & dwight"
+    ],
+    "acquirer": "Dwight",
+    "target": "Bali",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=2(stake in); fmcg=3; companies=1"
+  },
+  {
+    "title": "Olaplex and Not Your Mother’s bolster Henkel Q3 sales growth. - Personal Care Insights",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wVFpkanFEMmtlcVRoRzFlMFd4bXBQM000OXlnUjl6enkyMjBDdFo0YjdxYXJ3ejF6QTJpdVZNUGJVZFRwTExyTHNxOFB3VDQ1T3lTQzhTT2gtcTktem4yckJRcVQtSGx3Z21UcU5jYXFqei01alpTX185T0paUQ?oc=5",
+    "summary": "Olaplex and Not Your Mother’s bolster Henkel Q3 sales growth. Personal Care Insights",
+    "published": "2026-11-12T08:00:00+00:00",
+    "source_name": "Personal Care Insights",
+    "query": "personal care brand acquisition",
+    "title_clean": "Olaplex and Not Your Mother’s bolster Henkel Q3 sales growth.",
+    "publisher": "Personal Care Insights",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "Personal Care Insights"
     ],
     "relevance_score": 16,
     "is_relevant": false,
+    "deal_terms_hit": [],
+    "fmcg_terms_hit": [
+      "personal care"
+    ],
+    "companies_hit": [
+      "henkel"
+    ],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=0(-); fmcg=3; companies=1"
+  },
+  {
+    "title": "Adventure Ready Brands Acquires CleanLife No Rinse - Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNa29hV2hHNDUyWEJYOXhWNXRXTTRhNG4tUEFLd096dWpQemNwRlA5RTFkbVJTREhyaHJYcXh2cC1YbjJmT0hnVDctR0JTczNIWFA3SFZzbUw3VDdTdzhKNVIwdk9wR1JHaTVBcGZ3TGZ3Y0FtdjlPYTBLUFZuTW9NVEpFSUl3MU5xaXIySl9KRGs0ZjlkX0lBTlZlM09oTkZBdXlkanhLaXBXZTQ?oc=5",
+    "summary": "Adventure Ready Brands Acquires CleanLife No Rinse Business Wire",
+    "published": "2026-10-27T07:00:00+00:00",
+    "source_name": "Business Wire",
+    "query": "personal care brand acquisition",
+    "title_clean": "Adventure Ready Brands Acquires CleanLife No Rinse",
+    "publisher": "Business Wire",
+    "domain": "news.google.com",
+    "credibility": 1.0,
+    "credibility_reason": "Tier 1 (wire/financial/primary): publisher 'business wire'",
+    "dup_count": 1,
+    "also_reported_by": [
+      "Business Wire"
+    ],
+    "relevance_score": 32,
+    "is_relevant": false,
     "deal_terms_hit": [
-      "acquisition"
+      "acquire",
+      "acquires"
     ],
     "fmcg_terms_hit": [],
     "companies_hit": [],
     "acquirer": "",
     "target": "",
-    "deal_value": "€2.4 billion",
+    "deal_value": "",
     "category": "Other / Diversified",
-    "relevance_reason": "deal=3(acquisition); fmcg=0; companies=0"
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=0; companies=0"
+  },
+  {
+    "title": "List of 29 Acquisitions by Procter & Gamble (Nov 2026) - Tracxn",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcDRDMXRKZjJ6NDRsSjZvNHdyd09HSjhFQUdnQkhCVDQtREF3MlI3UGNzSk92UXVmMGhWLWZaMkR0eEVoVW5OTW1DRzQ2QjBqQWlGX1hIMzVMY1pSRzV4aVgxemd0QnRqVHFsUHZvbmt5MGtXZ0RJQVdVbVY2M0VTdUdPNnlZcDk2VXdXamZoWUJBbFUzQUJuM2tRdXo3WnpaOFNfdTVjV3FlbFIzc2Rr?oc=5",
+    "summary": "List of 29 Acquisitions by Procter & Gamble (Nov 2026) Tracxn",
+    "published": "2026-11-01T07:00:00+00:00",
+    "source_name": "Tracxn",
+    "query": "personal care brand acquisition",
+    "title_clean": "List of 29 Acquisitions by Procter & Gamble (Nov 2026)",
+    "publisher": "Tracxn",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 2,
+    "also_reported_by": [
+      "Tracxn"
+    ],
+    "relevance_score": 39,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "acquisition",
+      "acquisitions"
+    ],
+    "fmcg_terms_hit": [],
+    "companies_hit": [
+      "procter & gamble"
+    ],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=6(acquisition,acquisitions); fmcg=0; companies=1"
+  },
+  {
+    "title": "News | Beauty company Clarins acquires 100% of Evok Hotels Collection - CoStar",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdGxsX1YyakI4TVdBemxVQjVhVHpfUllKTldOaF82WHp1Vnl1RmViNjh4RE1nZTN5X0xEYUNuZk9CY1MyNHhuR1NkVHRLRlV3SGN3a0hpRkVDTV9aQUZlRFpuQ2NFZ29MX245Vk1jSmRzLU1YY19PUHc2V001UGlFZU9LaG1YdkFVcjlIbVpYNkU0bFFfMUFKVUNHOFVzMlR3V3ZORg?oc=5",
+    "summary": "News | Beauty company Clarins acquires 100% of Evok Hotels Collection CoStar",
+    "published": "2026-11-30T16:52:16+00:00",
+    "source_name": "CoStar",
+    "query": "beauty brand acquired",
+    "title_clean": "News | Beauty company Clarins acquires 100% of Evok Hotels Collection",
+    "publisher": "CoStar",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "CoStar"
+    ],
+    "relevance_score": 39,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "acquire",
+      "acquires"
+    ],
+    "fmcg_terms_hit": [
+      "beauty"
+    ],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=2; companies=0"
+  },
+  {
+    "title": "Medicube Owner APR Corp Acquires Dr. Melaxin - The Business of Fashion",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOc0M0Qk1zNTBJZnBSeUVReXk2akU1VVZSSGVqUWpWQ0VEX2lvRkFYQTJNdkZDdldjQ3FZdS00VEhWRGJ4Q0NiZVhfeHFWdlozRmFrSjdPZ0RNY2taWi0zVmdPNHJETjhhM2c3QmszcFF2Q3NUbndHMERLeFlNd1JjUQ?oc=5",
+    "summary": "Medicube Owner APR Corp Acquires Dr. Melaxin The Business of Fashion",
+    "published": "2026-11-28T11:10:32+00:00",
+    "source_name": "The Business of Fashion",
+    "query": "beauty brand acquired",
+    "title_clean": "Medicube Owner APR Corp Acquires Dr. Melaxin",
+    "publisher": "The Business of Fashion",
+    "domain": "news.google.com",
+    "credibility": 0.75,
+    "credibility_reason": "Tier 2 (trade press): publisher 'the business of fashion'",
+    "dup_count": 1,
+    "also_reported_by": [
+      "The Business of Fashion"
+    ],
+    "relevance_score": 32,
+    "is_relevant": false,
+    "deal_terms_hit": [
+      "acquire",
+      "acquires"
+    ],
+    "fmcg_terms_hit": [],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=0; companies=0"
+  },
+  {
+    "title": "APR acquires TikTok beauty hit Dr. Melaxin - The Korea Herald",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VUmlvazV0RGs3LXhkSlJ5UmZfb0ZBWFp6ZHFJc2JGclNwME0tYUplRTV4MUVOLVo3TllwblVULU51NnpQNldsUVdPUkRxMXB0UzQzeDVtdw?oc=5",
+    "summary": "APR acquires TikTok beauty hit Dr. Melaxin The Korea Herald",
+    "published": "2026-11-26T08:36:50+00:00",
+    "source_name": "The Korea Herald",
+    "query": "beauty brand acquired",
+    "title_clean": "APR acquires TikTok beauty hit Dr. Melaxin",
+    "publisher": "The Korea Herald",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "The Korea Herald"
+    ],
+    "relevance_score": 39,
+    "is_relevant": true,
+    "deal_terms_hit": [
+      "acquire",
+      "acquires"
+    ],
+    "fmcg_terms_hit": [
+      "beauty"
+    ],
+    "companies_hit": [],
+    "acquirer": "APR",
+    "target": "TikTok",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=6(acquire,acquires); fmcg=2; companies=0"
+  },
+  {
+    "title": "How Beauty Brands Acquire & Engage Customers Using Beauty Tech - perfectcorp.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR25JdDJIWmRndXNubTBjUGNERHVCV0tmN21iYUJNX1pjcWtfZHZOOExhTDYyVWxhNVdwaDhqT1NxS2lmTVVTVW9Mek1KczNheWZfa3BRdHNpc1ByUHFjQlI4c0R0WVBaaFg3OU9HWmQ4b2ROQlQzREtnaEROWkxfd3hQSlF0eVE5R2MyV0RwZF9SUWYtVEttcU5BUG1kUQ?oc=5",
+    "summary": "How Beauty Brands Acquire & Engage Customers Using Beauty Tech perfectcorp.com",
+    "published": "2026-11-13T08:00:00+00:00",
+    "source_name": "perfectcorp.com",
+    "query": "beauty brand acquired",
+    "title_clean": "How Beauty Brands Acquire & Engage Customers Using Beauty Tech",
+    "publisher": "perfectcorp.com",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "perfectcorp.com"
+    ],
+    "relevance_score": 23,
+    "is_relevant": false,
+    "deal_terms_hit": [
+      "acquire"
+    ],
+    "fmcg_terms_hit": [
+      "beauty"
+    ],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Beauty & Personal Care",
+    "relevance_reason": "deal=3(acquire); fmcg=2; companies=0"
   },
   {
     "title": "Private capital–fueled economic growth might be knocking on India’s doors soon - Deloitte",
@@ -735,87 +961,52 @@
     "relevance_reason": "deal=0(-); fmcg=0; companies=0"
   },
   {
-    "title": "Nestle, Lenskart to Eternal: 10 consumer stocks see FII buying after 15 months - The Financial Express",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaFl5eHRPcUNPUWs1UDN6VlN2RXZ4T0JpN0lHZ1QzZXJEYy00VnRXeG5ieWdNcHdRY3IxcjN4bEpGOEdBY1FianFvcms1TXo4cXh0cDJrVS1uSWVEZTA2VVFCdTJBMmxTYlppVzZ6VkRubUduMTJ3aTJUSjRlOXJrN0VUdEprOUxnR3RTVVoyRm0tRXc3U3FscnNDcGRSQWlrRzNZOW1OdHpxMy1XbXkyNlk0MzBCZ1h0WHU2TTNjd2xxaEXSAcoBQVVfeXFMTUN3X0JOTElTbXFRWmdJb0RabnBQQ3Iyd0dCS2RBalpiLVlXWkJ1Y1VTRXZrRzZ2Mk9na1FBN0FkRV9HekR2dk1Samc4aW9BXzlzLWNsZWRVZ0l4TlNidzhDa1REZmRnaV9uR1ZBaHVOOUM3cHdsTGhETVlvaUN5d2x3Sk9jVlhhTkxVbVdRQzhHZFExWFQ0STNIRzVrdjNqQlJLRXZfRk1oY3dDWFU0azhtVlJJQ2xGX0I0U3JnMzhqTmNFaTVrMDltZw?oc=5",
-    "summary": "Nestle, Lenskart to Eternal: 10 consumer stocks see FII buying after 15 months The Financial Express",
-    "published": "2026-11-23T08:03:21+00:00",
-    "source_name": "The Financial Express",
+    "title": "369 Private Equity Firms in Spain (Oct, 2026) - Tracxn",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGhIbFpsdGt3bktCZ2xKN2NObDA2cXY5bEtVdUNFUjZDTkgzdEY5WTNKUVB2eTd6ZDYxSnlLZkktTVpJejNsNkFpTlppNi1yYmw2MzRoY2lJTzFkMVpscld1Yno0MTRYZkRMbFk2OExxSmpzX2ZFVTY4S1hzYnVPVE1MWV82cjlHamNhdG9xMXFMSTRzVnprbnQxS1BoUWxJQm5RZEFHVDFJby1xdzdoSw?oc=5",
+    "summary": "369 Private Equity Firms in Spain (Oct, 2026) Tracxn",
+    "published": "2026-10-31T07:00:00+00:00",
+    "source_name": "Tracxn",
     "query": "FMCG private equity investment",
-    "title_clean": "Nestle, Lenskart to Eternal: 10 consumer stocks see FII buying after 15 months",
-    "publisher": "The Financial Express",
+    "title_clean": "369 Private Equity Firms in Spain (Oct, 2026)",
+    "publisher": "Tracxn",
     "domain": "news.google.com",
-    "credibility": 1.0,
-    "credibility_reason": "Tier 1 (wire/financial/primary): publisher 'the financial express'",
-    "dup_count": 1,
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 2,
     "also_reported_by": [
-      "The Financial Express"
+      "Tracxn"
     ],
-    "relevance_score": 6,
+    "relevance_score": 0,
     "is_relevant": false,
     "deal_terms_hit": [],
     "fmcg_terms_hit": [],
-    "companies_hit": [
-      "nestle"
-    ],
+    "companies_hit": [],
     "acquirer": "",
     "target": "",
     "deal_value": "",
     "category": "Other / Diversified",
-    "relevance_reason": "deal=0(-); fmcg=0; companies=1"
+    "relevance_reason": "deal=0(-); fmcg=0; companies=0"
   },
   {
-    "title": "ITC, Marico, GCPL, Nestle India: Will FPIs raise stakes? What Jefferies says - Business Today",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPb0FlYXlIUWtxUy1oRHlJVHFLdGdDX0pVemtsX0ZTd0tFTGNLX21PZFBDcEZvOE5fMDRGZkgwY1ZTTmZjU3NoS1pWS1Y1djcxbVl0Y3pPOFVqMWt6dUZCVmh0eUVxVkdLUFVORXk5bW1FZVhNVVFLWmptd2l5N2MtTU5NM1pOU1dXMHB3Xzlnc0ZSZXFtdFRab0dCbmdES0FEOUxoVVFXUkJfaEp2VTJuMXlLVXVxRThfeFZ5X3JDVkRjYUh2ei1LRnk5ZENkVjcydUhKMGR30gHbAUFVX3lxTE4wNmNldzBORGRsZUVPQkRsXzV0NWZEN0w5VzBxczNtdFphNWhYS3RCd2UySDcyMGc5QlZQUzJmUi1jSFQ0QmxBN19DRlhfQWM2bmFkN1BKbEwyZk1lQlV0ZzRwbGRsMEVacFZoNjZ6Zkhtb2x5eEdzVXRpVGNRX3ZxbFVtUk1Zc3FJN1NGTnBBS19hblVMTVFYLUdrQ250bDVXbzhvbnpabmR2RlJWMDA0NkZKaGxDdUR2OGFpdGxkTWVGY2Y1bGZBM2VQZ3R5VFhFN2N1dDh2MUpydw?oc=5",
-    "summary": "ITC, Marico, GCPL, Nestle India: Will FPIs raise stakes? What Jefferies says Business Today",
-    "published": "2026-11-23T06:58:20+00:00",
-    "source_name": "Business Today",
+    "title": "Thomas Clark’s Rawlings Deal Is Partners Group’s Second Big Sports Bet in Two Months - Observer",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQakdpeUc0MXJEcm9mYktjWW1hWmF6emhNNjZTdG5MS1VvZzdLMEp6eUstc09YTjYyUHQ3LWZ1RjhLT0xpX1cwMkxrUVFBSVZhUi13eEtlT2xXZ3Jyc0ZpajRQZGFZMS1VbDloRnpvUTN6WGJ2RGNOZDZ3RmhmM3F3OVF3THJOcXNudTI1ZVQ5UU1QRUlJNEN6aEZSRko4cmYtMUdjTzUtZ1otTDBLQzBEUWd3?oc=5",
+    "summary": "Thomas Clark’s Rawlings Deal Is Partners Group’s Second Big Sports Bet in Two Months Observer",
+    "published": "2026-11-28T23:57:22+00:00",
+    "source_name": "Observer",
     "query": "FMCG private equity investment",
-    "title_clean": "ITC, Marico, GCPL, Nestle India: Will FPIs raise stakes? What Jefferies says",
-    "publisher": "Business Today",
+    "title_clean": "Thomas Clark’s Rawlings Deal Is Partners Group’s Second Big Sports Bet in Two Months",
+    "publisher": "Observer",
     "domain": "news.google.com",
     "credibility": 0.4,
     "credibility_reason": "Unrecognized source (news.google.com) — default",
     "dup_count": 1,
     "also_reported_by": [
-      "Business Today"
+      "Observer"
     ],
-    "relevance_score": 19,
-    "is_relevant": false,
-    "deal_terms_hit": [],
-    "fmcg_terms_hit": [],
-    "companies_hit": [
-      "itc",
-      "marico",
-      "nestle",
-      "nestle india"
-    ],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Other / Diversified",
-    "relevance_reason": "deal=0(-); fmcg=0; companies=4"
-  },
-  {
-    "title": "BGS Advances Portfolio Reshaping With Latest Brand Divestiture - Zacks Investment Research",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaE92MklMQXEtNU9XTWVUQTRid09uVF9ha0tqa3lpUzVGTjdpRnVDQVc3VVgzM3dKZWVrZUgyUERZRUxRaW5XdGhzeHluR1h6dnhIbUxqOWxDcU1ORUdDUDhITkdGbF9HeHROcWRnaHlWdjZPbzZ4cnluaENOdEdBY2xSczlPM1FUanBUUW51akVvc3A0TUFJaWFYYzJiWGU4YnVKMWR3?oc=5",
-    "summary": "BGS Advances Portfolio Reshaping With Latest Brand Divestiture Zacks Investment Research",
-    "published": "2026-10-14T07:00:00+00:00",
-    "source_name": "Zacks Investment Research",
-    "query": "consumer staples divestiture",
-    "title_clean": "BGS Advances Portfolio Reshaping With Latest Brand Divestiture",
-    "publisher": "Zacks Investment Research",
-    "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
-    "also_reported_by": [
-      "Zacks Investment Research"
-    ],
-    "relevance_score": 22,
+    "relevance_score": 5,
     "is_relevant": false,
     "deal_terms_hit": [
-      "divest",
-      "divestiture"
+      "deal"
     ],
     "fmcg_terms_hit": [],
     "companies_hit": [],
@@ -823,7 +1014,61 @@
     "target": "",
     "deal_value": "",
     "category": "Other / Diversified",
-    "relevance_reason": "deal=4(divest,divestiture); fmcg=0; companies=0"
+    "relevance_reason": "deal=1(deal); fmcg=0; companies=0"
+  },
+  {
+    "title": "Nearly 50 pc of FII money which left Indian markets in 10 months returns in Nov - Telangana Today",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMXNBZzkyWUlUX0lEbGMxbG5ZTml2VDJvNjdjbXNMeFZKN21qaTNsT2lXcHJVeDJERHROSC0xY3JDUERYZGtTVkRSbmR4MGFzc1p5OTV0N0JCLTAwYVYtY3ZlR0laUVJ2SnI5cVBLY1lacFhJUEpmbV9pQnFFRklzSVEtZGFiZ3h4OUNnUw?oc=5",
+    "summary": "Nearly 50 pc of FII money which left Indian markets in 10 months returns in Nov Telangana Today",
+    "published": "2026-11-29T03:57:18+00:00",
+    "source_name": "Telangana Today",
+    "query": "FMCG private equity investment",
+    "title_clean": "Nearly 50 pc of FII money which left Indian markets in 10 months returns in Nov",
+    "publisher": "Telangana Today",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "Telangana Today"
+    ],
+    "relevance_score": 0,
+    "is_relevant": false,
+    "deal_terms_hit": [],
+    "fmcg_terms_hit": [],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=0(-); fmcg=0; companies=0"
+  },
+  {
+    "title": "FPIs Pump Record Rs 1.54 Trillion Into Indian Equities in November - Siliconindia",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQT0otWVF5YzQ3cDAwTDhFWjM1VDFTby04SVhadThYcDQ3T1gyaGZwdzVuVzdiZzMtUENZVnY3Rm1MU2V6LUZfZE84TmZkUUxKWHRNc2tBWXpqVW5kSEljRlR0WmN5T3h3NFBzTlFBampMbXpvQ3UyYnJxU2VCOXkyNnZkZ0VhY1dDX2I2SWJzUkdWdWRyMmtzbGJlWEpLcVRYUER2Q2xWcm9OMENlYmpwbDF0YTN4Qzc0dnFLTGZLU04?oc=5",
+    "summary": "FPIs Pump Record Rs 1.54 Trillion Into Indian Equities in November Siliconindia",
+    "published": "2026-11-30T05:18:36+00:00",
+    "source_name": "Siliconindia",
+    "query": "FMCG private equity investment",
+    "title_clean": "FPIs Pump Record Rs 1.54 Trillion Into Indian Equities in November",
+    "publisher": "Siliconindia",
+    "domain": "news.google.com",
+    "credibility": 0.4,
+    "credibility_reason": "Unrecognized source (news.google.com) — default",
+    "dup_count": 1,
+    "also_reported_by": [
+      "Siliconindia"
+    ],
+    "relevance_score": 0,
+    "is_relevant": false,
+    "deal_terms_hit": [],
+    "fmcg_terms_hit": [],
+    "companies_hit": [],
+    "acquirer": "",
+    "target": "",
+    "deal_value": "rs 1.54 trillion",
+    "category": "Other / Diversified",
+    "relevance_reason": "deal=0(-); fmcg=0; companies=0"
   },
   {
     "title": "Kraft Heinz (KHC) Agrees $650 Million Coffee Divestiture While Keeping A Minority Stake - Simply Wall St",
@@ -857,34 +1102,5 @@
     "deal_value": "$650 million",
     "category": "Beverages",
     "relevance_reason": "deal=6(minority stake,divest,divestiture); fmcg=0; companies=1"
-  },
-  {
-    "title": "General Mills (GIS) Stock Price, News & Analysis - 24/7 Wall St.",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2OUhNNnF6NUJNS2NIc1JwNG91LUZuM3FUT2R4dGtMWTlDbDlYUllVY2lva3ZRLXNwb0VycXlfMGVoLTRWbHVDNzBPd04?oc=5",
-    "summary": "General Mills (GIS) Stock Price, News & Analysis 24/7 Wall St.",
-    "published": "2026-10-15T07:00:00+00:00",
-    "source_name": "24/7 Wall St.",
-    "query": "consumer staples divestiture",
-    "title_clean": "General Mills (GIS) Stock Price, News & Analysis",
-    "publisher": "24/7 Wall St.",
-    "domain": "news.google.com",
-    "credibility": 0.4,
-    "credibility_reason": "Unrecognized source (news.google.com) — default",
-    "dup_count": 1,
-    "also_reported_by": [
-      "24/7 Wall St."
-    ],
-    "relevance_score": 6,
-    "is_relevant": false,
-    "deal_terms_hit": [],
-    "fmcg_terms_hit": [],
-    "companies_hit": [
-      "general mills"
-    ],
-    "acquirer": "",
-    "target": "",
-    "deal_value": "",
-    "category": "Other / Diversified",
-    "relevance_reason": "deal=0(-); fmcg=0; companies=1"
   }
 ]
